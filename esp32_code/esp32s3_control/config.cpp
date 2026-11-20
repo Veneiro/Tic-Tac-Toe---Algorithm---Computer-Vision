@@ -8,23 +8,23 @@
 const LinearPosition home_position = {0.0, 26.0, 15.35};
 const int pines_CS[3] = {PIN_CS1, PIN_CS2, PIN_CS3};
 const LinearPosition array_piezas[5] = {
-  {-8.2, 27.00, z_trabajo},
-  {-4.3, 27.40, z_trabajo},
-  {-1.0, 27.47, z_trabajo},
-  {2.70, 27.8, z_trabajo},
-  {6.3, 27.88, z_trabajo}
+  {-8.2, 27.00+0.5, z_trabajo},
+  {-4.3, 27.40+0.5, z_trabajo},
+  {-1.0, 27.47+0.5, z_trabajo},
+  {2.70, 27.8+0.5, z_trabajo},
+  {6.3, 27.88+0.5, z_trabajo}
 };
 const LinearPosition array_piezas_enemigas[5] = {
-  {-8.72, 40.94, z_trabajo},
-  {-4.83, 41.40, z_trabajo},
-  {-1.66, 41.42, z_trabajo},
-  {2.00, 41.42, z_trabajo},
-  {5.64, 41.91, z_trabajo}
+  {-8.72, 40.94+0.5, z_trabajo},
+  {-4.83, 41.40+0.5, z_trabajo},
+  {-1.66, 41.42+0.5, z_trabajo},
+  {2.00, 41.42+0.5, z_trabajo},
+  {5.64, 41.91+0.5, z_trabajo}
 };
 const LinearPosition board_grids[3][3] = {
-  {{2.9, 38.57, z_trabajo}, {3.00, 34.6, z_trabajo}, {3.0, 30.62, z_trabajo}},
-  {{-1.4, 38.33, z_trabajo}, {-1.40, 34.40, z_trabajo}, {-1.23, 30.62, z_trabajo}},
-  {{-5.45, 38.0, z_trabajo}, {-5.4, 34.30, z_trabajo}, {-5.4, 30.42, z_trabajo}}
+  {{2.9, 38.57, z_trabajo}, {3.00, 34.6, z_trabajo}, {3.0, 30.62+0.5, z_trabajo}},
+  {{-1.4, 38.33, z_trabajo}, {-1.40, 34.40, z_trabajo}, {-1.23, 30.62+0.5, z_trabajo}},
+  {{-5.45, 38.0, z_trabajo}, {-5.4, 34.30, z_trabajo}, {-5.4, 30.42+0.5, z_trabajo}}
 };
 bool encoder_inicia_bien = true;
 volatile bool interrupt_flag = false;

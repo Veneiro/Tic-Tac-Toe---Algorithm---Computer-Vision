@@ -342,7 +342,7 @@ static int _validarMovHumano(int ant[3][3], int nvo[3][3])
 /** @brief Parsea el payload JSON completo recibido de la cámara, actualiza el estado del tablero,
  *  ordena al robot que se mueva y refresca el LCD.
  *  @param entrada Cadena JSON que contiene "tablero", "movimiento", arrays de piezas laterales y banderas. */
-void procesarEntradaTablero(const String &entrada)
+bool procesarEntradaTablero(const String &entrada)
 {
   int tableroSnapshot[3][3];
   String tableroParseado = entrada;
